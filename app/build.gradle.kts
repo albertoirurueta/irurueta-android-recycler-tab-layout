@@ -12,7 +12,11 @@ plugins {
 
 android {
     namespace = "com.irurueta.android.recyclertablayout.app"
-    compileSdk = 36
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.irurueta.android.recyclertablayout.app"

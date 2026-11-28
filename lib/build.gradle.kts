@@ -80,7 +80,12 @@ kotlin {
 
 dokka {
     dokkaSourceSets {
+        // Since Dokka 2.3.0 the variant source set owns the source roots; documenting "main" as
+        // well makes Dokka fail because both source sets share the same roots
         named("main") {
+            suppress.set(true)
+        }
+        named("release") {
             includes.from("module.md")
         }
     }
