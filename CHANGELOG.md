@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.1.13] - 2026-11-29
+
 ### Changed
 
 - Build toolchain upgraded to Gradle 9.9.3, Android Gradle Plugin 9.5.3 and Dokka 2.3.0; documentation site built
@@ -125,7 +127,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   `tabIndicatorMarginEnd`, `tabOnScreenLimitEnabled`, `tabMinWidth` and `scrollEnabled`, with RTL layout support.
 - Sample app demonstrating the view.
 
-[Unreleased]: https://github.com/albertoirurueta/irurueta-android-recycler-tab-layout/compare/1.1.12...HEAD
+[Unreleased]: https://github.com/albertoirurueta/irurueta-android-recycler-tab-layout/compare/1.1.13...HEAD
+[1.1.13]: https://github.com/albertoirurueta/irurueta-android-recycler-tab-layout/compare/1.1.12...1.1.13
 [1.1.12]: https://github.com/albertoirurueta/irurueta-android-recycler-tab-layout/compare/1.1.11...1.1.12
 [1.1.11]: https://github.com/albertoirurueta/irurueta-android-recycler-tab-layout/compare/1.1.10...1.1.11
 [1.1.10]: https://github.com/albertoirurueta/irurueta-android-recycler-tab-layout/compare/1.1.9...1.1.10
