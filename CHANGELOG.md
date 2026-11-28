@@ -7,6 +7,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Build toolchain upgraded to Gradle 9.9.3, Android Gradle Plugin 9.5.3 and Dokka 2.3.0; documentation site built
+  with Antora 3.2.3.
+- Sample app updated to Compose BOM 2026.11.01 and now compiles against Android API 37.1. The library itself is
+  unchanged and keeps `compileSdk` 36.
+
 ## [1.1.12] - 2026-11-19
 
 ### Added
