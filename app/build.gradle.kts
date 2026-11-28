@@ -12,14 +12,18 @@ plugins {
 
 android {
     namespace = "com.irurueta.android.recyclertablayout.app"
-    compileSdk = 36
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.irurueta.android.recyclertablayout.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 10
-        versionName = "1.1.12"
+        versionCode = 11
+        versionName = "1.1.13"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
