@@ -5,6 +5,13 @@ NOTE: This documentation was generated with the assistance of AI. Please report 
 The complete list of changes in each release is in the repository's
 https://github.com/albertoirurueta/irurueta-android-recycler-tab-layout/blob/main/CHANGELOG.md[CHANGELOG].
 
+== 1.1.13
+
+* Maintenance release: the library code is unchanged.
+* Build toolchain updated to Gradle 9.9.3, Android Gradle Plugin 9.5.3 and Dokka 2.3.0; this site is now built with
+  Antora 3.2.3.
+* The sample app uses Compose BOM 2026.11.01 and compiles against Android API 37.1.
+
 == 1.1.12
 
 * The repository now uses gitflow: development happens on `develop`, and `main` only receives releases.
