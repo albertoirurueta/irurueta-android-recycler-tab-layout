@@ -117,10 +117,15 @@ jobs:
           gh label create sync --description "Sync pull request from a release branch back into develop" --color 0e8a16 \
             || gh label list --search sync >/dev/null
 
+      # A pull request opened with the default GITHUB_TOKEN is authored by github-actions[bot], and GitHub holds
+      # its workflow runs (the Security checks) until someone approves them by hand. Opening it with a personal
+      # access token stored in the SYNC_TOKEN secret (fine-grained, this repository only, "Pull requests: read and
+      # write") makes the token's owner the author, so the checks start on their own. Without that secret this
+      # falls back to GITHUB_TOKEN and the checks need manual approval, as before.
       - name: Open pull request into develop
         if: steps.guard.outputs.exists == 'false'
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.SYNC_TOKEN || secrets.GITHUB_TOKEN }}
           RELEASE_VERSION: ${{ steps.versions.outputs.release_version }}
           NEXT_SNAPSHOT: ${{ steps.versions.outputs.next_snapshot }}
           CONFLICT: ${{ steps.merge.outputs.conflict }}
